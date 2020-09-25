@@ -1,7 +1,7 @@
 
 * Getting Started
 
-  * [Setup](setup)
+  * [Setup engine development](setup-engine-development)
   * [Troubleshooting](troubleshooting)
   * [Playground](playground)
   * [Tanks](tanks)
