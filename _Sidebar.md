@@ -9,9 +9,9 @@
 * Essentials
 
   * [Foundry API](https://foundry2d.org/api/index.html)
-  * [Traits](traits)
-  * [Optimize](optimize)
-  * [Krom](krom)
+  * [[Traits]]
+  * [[Optimize]]
+  * [[Krom]]
   * [Physics](physics)
   * [[Sound]]
   * [[Navmesh]]
@@ -24,38 +24,38 @@
 
 * Code
 
-  * [WebAssembly](wasm)
-  * [JS](js)
-  * [Machine Learning](machine_learning)
-  * [Transform](transform)
-  * [Find objects in the scene](Find-objects-in-the-scene)
+  * [[WebAssembly]]
+  * [[JS]]
+  * [[Machine Learning]]
+  * [[Transform]]
+  * [[Find objects in the scene]]
 
 * Logic Nodes
 
-  * [Reference](reference)
+  * [[Reference]]
 
 * Deployment
 
-  * [Windows](windows)
-  * [Linux](linux)
-  * [macOS](macos)
-  * [HTML5](html5)
-  * [Android](android)
-  * [iOS](ios)
-  * [Consoles](consoles)
+  * [[Windows]]
+  * [[Linux]]
+  * [[macOS]]
+  * [[HTML5]]
+  * [[Android]]
+  * [[iOS]]
+  * [[Consoles]]
 
 * Engine Development
 
-  * [Architecture](architecture)
-  * [Git Version](gitversion)
-  * [Logic Nodes](logicnodes)
-  * [Contribute](contribute)
+  * [[Architecture]]
+  * [[Git Version]]
+  * [[Logic Nodes]]
+  * [[Contribute]]
 
 * Remarks
 
   * [Roadmap](https://github.com/foundry2D/foundry2d/projects/1)
-  * [Project History](history)
-  * [Games made with Foundry](Games-made-with-Foundry)
+  * [[Project History]]
+  * [[Games made with Foundry]]
 
 * Links
   * [Kha Manual](https://github.com/KTXSoftware/Kha/wiki)
