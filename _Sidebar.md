@@ -1,11 +1,10 @@
 
 * Getting Started
 
-  * [Setup engine development](setup-engine-development)
-  * [Troubleshooting](troubleshooting)
-  * [Playground](playground)
-  * [Tanks](tanks)
-  * [Tutorials by community](community_tutorials)
+  * [[Setup engine development]]
+  * [[Troubleshooting]]
+  * [[Tanks]]
+  * [[Tutorials by community]]
 
 * Essentials
 
@@ -14,8 +13,8 @@
   * [Optimize](optimize)
   * [Krom](krom)
   * [Physics](physics)
-  * [Sound](sound)
-  * [Navmesh](navmesh)
+  * [[Sound]]
+  * [[Navmesh]]
   * [Tilesheet Editor](tilesheet)
   * [UI Editor](ui_editor)
   * [Debug](debug)
