@@ -21,4 +21,4 @@ class MyScript extends found.Trait{
 They are programmed like haxe classe's except they extend the Trait class and add the different functions for each engine event in the new function of the class.
 ## Visual/LogicNode Traits
 Visual Traits act like traits but are constructed visually in the Foundry 2d Editor. Here is an example from the editor:
-
+![](https://github.com/foundry2D/foundry_wiki_images/blob/main/visual_traits/visualNodes.png)
