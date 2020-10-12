@@ -1,6 +1,6 @@
 # Physics
 
-The physic engine used in Foundry is the [echo]() physics library made by Austin East. The physics engine is updated before Traits update and after the awakes/inits of the scene. Objects which have a rigidbody added to their definition will automatically be setup right for use with this physics engine. Be sure to add a collider if ever you want collision detection:
+The physic engine used in Foundry is the [echo](https://github.com/AustinEast/echo/) physics library made by Austin East. The physics engine is updated before Traits update and after the awakes/inits of the scene. Objects which have a rigidbody added to their definition will automatically be setup right for use with this physics engine. Be sure to add a collider if ever you want collision detection:
 
 ![](https://github.com/foundry2D/foundry_wiki_images/blob/main/physics/inspector_rigibody.png)
 
