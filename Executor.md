@@ -7,7 +7,7 @@ The Executor class was developed to simplify multithreading code, have data loca
 
 ### How it works:
 
-The general workflow is to first determine what data you would like to work on. Here is an example of a data structure(1) to process translations in batch:
+The general workflow is to first determine what data you would like to work on. Here is an example of a data structure[(1)](#annexes) to process translations in batch:
 ```
 typedef MoveData ={
 	public var _positions:Vector2;
@@ -114,8 +114,7 @@ This will enable the `doIt` function to be called on multiple threads and set th
 
 
 
-
------------------------------------------------------------
+## Annexes
 #### (1): 
 If ever you would like that structure to be fast on both the js target and the native targets you can add these defines:
 ```
