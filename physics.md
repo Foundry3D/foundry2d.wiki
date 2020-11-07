@@ -12,3 +12,7 @@ When editing the collision you will use the collision editor which enables editi
 With the power of macro's, we can know, based on a rigidbody, which object it is associated to by doing `body.object`. This will help when detecting collisions because the colliding bodies are returned to the listening function.
 
 To add listeners use the onCollision function from the Objects class.
+
+Don't forget to release the collision listeners(returned by the `onCollision` function) when your object is removed from scene or when we stop the play mode in the editor. Failing to do so, you will have faulty multiple collision detection.
+
+The general method for this is to add the collision in your Trait(Script) and use `notifyOnRemove` to clear the listeners from the physics system. For an example of how this works have a look at the [OnCollisionNode](https://github.com/foundry2D/foundry2d/blob/master/Sources/found/node/OnCollisionNode.hx)
