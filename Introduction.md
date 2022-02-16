@@ -4,7 +4,7 @@ Foundry is a high level 2D game engine for building games easily in a cross-targ
 Based on the Haxe programming language and the Kha framework it can cross-compile your code and optimize
 your assets for even the most obscure systems.
 
-The main development is held by [John-Sebastien Nado](https://foundry2d.org/)
+The main development is held by [Jean-Sébastien Nadeau](https://foundry2d.org/)
 
 Things you can do now:
 * Why not follow me on [Twitter](https://twitter.com/mundusnine)?
